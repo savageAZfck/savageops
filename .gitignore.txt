@@ -1,0 +1,4 @@
+1.env
+2__pycache__/
+3*.pyc
+4.DS_Store

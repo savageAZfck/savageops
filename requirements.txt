@@ -1,0 +1,6 @@
+   fastapi
+   motor
+   python-jose[cryptography]
+   pydantic>=2.0.0
+   uvicorn
+   pymongo
